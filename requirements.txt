@@ -1,0 +1,9 @@
+beautifulsoup4
+requests
+pyyaml
+langchain
+langchain-community
+langchain-openai
+fastembed
+chromadb
+tiktoken

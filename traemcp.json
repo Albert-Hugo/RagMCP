@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "RagMCP": {
+      "command": "python",
+      "args": [
+        "c:/Users/Ido/Documents/trae_projects/RagMCP/main.py",
+        "--mcp"
+      ],
+      "env": {
+        "MCP_EMBEDDING_PROVIDER": "fastembed"
+      }
+    }
+  }
+}
